@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: MPL-2.0
+# Build settings for MuseFM (tools/build.py): BLE central on fm1-base's own stack, no Bluetooth audio.
+name = "MUSEFM"
+id_prefix = "FM-1_12"
+usb_manufacturer = "MuseFM"
+usb_product = "MUSEFM FM-1"
+o2 = []
+words = "words.tsv"
+include = ["../core/muse_protocol", "../core/dsp", "../core/gen_engine"]
+ble = true
+ble_stack = "own"
+ble_central = true
+toolchain = "open"
+tagline = "Muse 2 EEG over BLE into the FM-1"
+repo = "https://github.com/DisruptiveEye/MuseFM"
+licence = "MPL-2.0"
+credits = "Built on fm1-base (MPL-2.0) and Optimist's Bluetooth stack."
+author = "Lisandro Carnielli, MD"
+description = "MuseFM turns the M-VAVE FM-1 into a stand-alone brain-computer music instrument. It connects directly over BLE to a Muse 2 headband, decodes EEG bands (delta, theta, alpha, beta, gamma), conscious eye blinks, accelerometer tilt and heart rate, and drives a fixed-point FM generative engine with Ambient, Melodic and Groove modes, heart-rate tempo sync, a 240x240 TFT interface, resting calibration and persistent settings."
+tags = ["synth", "fm", "generative", "ambient", "sequencer"]
+install = "https://github.com/DisruptiveEye/MuseFM"
+screenshot = "docs/img/home.png"

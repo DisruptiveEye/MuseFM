@@ -1,0 +1,2 @@
+# Boot splash test: APP_SPLASH draws images/screen.png (RLE) at boot.
+expect splash_lit.0.239 > 50000

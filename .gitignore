@@ -1,0 +1,17 @@
+# Python environments and toolchains (downloaded by tools/get_toolchain.sh)
+.venv*/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Build outputs and downloaded toolchain inside the vendored fm1-base
+firmware/fm1-base/.toolchain/
+firmware/fm1-base/template/build/
+firmware/fm1-base/examples/*/build/
+app/build/
+app/web/
+
+# Generated audio/package artifacts (keep PNG screenshots and source assets)
+*.rfm1
+*.wav
+*.ppm

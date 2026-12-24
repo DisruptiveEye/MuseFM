@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: MPL-2.0
+# The screen reader's words for MuseFM (fm1-reader): the text on the screen <TAB> what to say.
+# url: https://example.com/musefm/words/
+MUSEFM	muse F M
+MUSE 2	muse 2
+MUSE	muse
+READY	ready
+SCANNING	scanning
+PAUSED	paused
+REC	record
+TP9	T P 9
+AF7	A F 7
+AF8	A F 8
+TP10	T P 10
+ACC	accelerometer

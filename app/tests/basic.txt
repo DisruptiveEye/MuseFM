@@ -1,0 +1,46 @@
+# MuseFM host simulator checks: tools/build.py app --host, then
+#   app/build/host/musefm_host app/tests/basic.txt app/build/host
+# The stand-in BLE device connects after ~2 s; app.c then feeds synthetic Muse notifications.
+wait 10000
+expect ble_dev 4
+expect pkts > 20
+expect ch1 > 3
+expect acc > 3
+expect ppg > 10
+expect bpm > 0
+shot screen.png
+wav tone.wav
+peakreset
+wait 200
+wavstop
+expect peak_db_min -30
+tap REC
+wait 100
+expect paused 1
+expect ble_dev 0
+tap REC
+wait 2200
+expect paused 0
+expect ble_dev 4
+shot resumed.png
+tap PLAY
+wait 100
+expect alpha > 0
+expect page 1
+shot dsp.png
+tap PLAY
+wait 100
+expect page 2
+shot setup.png
+turn SELECT 2
+wait 100
+expect eogfloor > 1400
+tap SEL
+wait 100
+expect mute 1
+tap SEL
+wait 100
+expect mute 0
+tap PLAY
+wait 100
+expect page 0

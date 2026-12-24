@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "musefm",
+  "name": "MuseFM",
+  "author": "Lisandro Carnielli, MD",
+  "license": "MPL-2.0",
+  "tagline": "Muse 2 EEG over BLE into the FM-1",
+  "description": "MuseFM turns the M-VAVE FM-1 into a stand-alone brain-computer music instrument. It connects directly over BLE to a Muse 2 headband, decodes EEG bands (delta, theta, alpha, beta, gamma), conscious eye blinks, accelerometer tilt and heart rate, and drives a fixed-point FM generative engine with Ambient, Melodic and Groove modes, heart-rate tempo sync, a 240x240 TFT interface, resting calibration and persistent settings.",
+  "tags": ["synth", "fm", "generative", "ambient", "sequencer"],
+  "install": "https://github.com/DisruptiveEye/MuseFM",
+  "source": "https://github.com/DisruptiveEye/MuseFM",
+  "screenshot": "docs/img/home.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["bluetooth-midi", "bluetooth-midi-devices", "usb-audio-in", "usb-audio-out", "screen-reader"]
+  },
+  "credits": "Built on fm1-base (MPL-2.0) and Optimist's Bluetooth stack."
+}
