@@ -1,0 +1,43 @@
+{
+  "id": "musefm",
+  "name": "MuseFM",
+  "version": "1.0",
+  "device": "m-vave-fm-1",
+  "target": "ac791n",
+  "tagline": "Autonomous M-VAVE FM-1 synthesizer controlled by a Muse 2 headband via BLE (EEG, blink, accelerometer, and PPG/BPM).",
+  "description": "MuseFM turns the M-VAVE FM-1 into a standalone generative FM instrument driven directly by a Muse 2 headband over Bluetooth LE—no phone or computer required. It features a custom BLE central in fm1-base, fixed-point DSP (5 EEG bands, bilateral conscious blink detection on AF7/AF8, accelerometer tilt/motion/shake, and PPG heart-rate tracking from 45 to 180 BPM), three generative modes (AMBIENT, MELODIC, GROOVE), a 240x240 TFT UI, physical controls, and flash persistence.",
+  "license": "MPL-2.0",
+  "repository": "https://github.com/DisruptiveEye/MuseFM",
+  "homepage": "https://github.com/DisruptiveEye/MuseFM",
+  "package": {
+    "file": "musefm-1.0.fwsc",
+    "path": "app/build/musefm-1.0.fwsc",
+    "flash_method": "usb-midi"
+  },
+  "authors": [
+    {
+      "name": "DisruptiveEye",
+      "url": "https://github.com/DisruptiveEye"
+    }
+  ],
+  "credits": [
+    "fm1-base (https://github.com/charlesvestal/fm1-base)",
+    "Optimist Bluetooth stack"
+  ],
+  "categories": [
+    "synth",
+    "generative",
+    "biofeedback",
+    "fm"
+  ],
+  "requirements": [
+    "M-VAVE FM-1 (AC791N / pi32v2)",
+    "Muse 2 headband (preset p51 for EEG + ACC + PPG)"
+  ],
+  "limitations": [
+    "Alpha quality depends on headband contact (especially AF7/AF8); use SETUP and EDIT.",
+    "BLINK is intentionally a conscious/strong blink.",
+    "PPG/BPM requires preset p51 on Muse 2.",
+    "No Bluetooth audio, WiFi, or OTA; updates are flashed via USB-MIDI."
+  ]
+}
