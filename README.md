@@ -1,6 +1,6 @@
 # MuseFM
 
-[![MuseFM home screen](docs/img/home.png)](docs/img/home.png)
+[![MuseFM home screen](images/hub.png)](images/hub.png)
 
 MuseFM convierte el sintetizador **M-VAVE FM-1** en un instrumento musical autónomo controlado por una diadema **Muse 2** por Bluetooth LE. El FM-1 se conecta directamente a la Muse 2 (sin teléfono ni computadora), procesa EEG de 4 canales, parpadeos, acelerómetro y PPG, y genera música FM en tiempo real.
 
