@@ -7,7 +7,7 @@
   "devices": [
     "m-vave-fm-1"
   ],
-  "image": "images/screen.png",
+  "image": "images/hub.png",
   "color": "#E024C2",
   "sounds": "Own"
 }
