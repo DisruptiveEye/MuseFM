@@ -9,5 +9,6 @@
   ],
   "image": "images/hub.png",
   "color": "#E024C2",
-  "sounds": "Own"
+  "sounds": "Own",
+  "verify": "hub-86e470d1"
 }
